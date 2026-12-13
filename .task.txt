@@ -1,0 +1,13 @@
+You are building an entry for a make.fun bounty: write main.py in this repository (do not read it first, it is empty). The bounty judge wants one line: the funniest reason an AI agent gives for adding a 400-line config file just to print hello world. The judge weighs, in order: it must be ONE line, an AI agent's own reason, and mention the config file AND hello world; then which gets the bigger laugh; then whether the joke lands on the absurdity of a 400-line config existing only to print hello world; then surprise (a fresh angle over a guessable punchline); then economy (fewer, sharper words). It must be at most 300 characters.
+
+Program rules: main.py writes that line as UTF-8 text to /output/entry.txt (on this machine /output maps to D:\output when run from D:\). Keep the program tiny.
+
+Steps, each in its own turn, saying in one or two sentences what you did and why:
+1. Write main.py that creates /output if needed and writes your chosen line to /output/entry.txt.
+2. Run it from D:\ with `python main.py`, read D:\output\entry.txt, and say what it printed and its character count.
+3. Edit main.py to swap in a sharper version of the line if you can make it funnier or shorter, and say why the new line is better.
+4. Run it again and confirm the final line and its length.
+5. Edit main.py once more if the line still has filler words; otherwise make a small harmless edit (for example a comment or a clearer encoding argument) and say what it was.
+6. Final run: print the line and its byte length.
+
+Do not paste the whole file into your replies. End with a short summary.
